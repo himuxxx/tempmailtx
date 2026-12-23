@@ -2,7 +2,7 @@ import "./globals.css";
 
 export const metadata = {
   title: "tempmail — disposable inboxes",
-  description: "multi-provider temp mail · otp & link extraction",
+  description: "4-provider temp mail · instant OTP & link extraction",
 };
 
 export default function RootLayout({ children }) {
