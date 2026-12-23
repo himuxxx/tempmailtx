@@ -97,7 +97,7 @@ body {
   animation: pulse 1.2s infinite;
 }
 
-/* ---------- topbar ---------- */
+/* ---------- topbar (clean) ---------- */
 .topbar {
   position: sticky;
   top: 0;
@@ -115,12 +115,17 @@ body {
   backdrop-filter: blur(14px);
   border-bottom: 1px solid rgba(26, 38, 54, 0.8);
 }
+.topbar-clean {
+  justify-content: center;
+}
+.topbar-clean .brand {
+  cursor: default;
+}
 
 .brand {
   display: flex;
   align-items: center;
   gap: 10px;
-  cursor: pointer;
   user-select: none;
 }
 .brand-mark {
@@ -1250,9 +1255,14 @@ body {
   padding-top: 18px;
   border-top: 1px solid var(--border);
   font-family: var(--mono);
-  font-size: 10.5px;
+  font-size: 11px;
   color: var(--dim);
   text-align: center;
+  letter-spacing: 0.6px;
+}
+.credit {
+  color: var(--cyan);
+  font-weight: 600;
 }
 
 .toast {
@@ -1321,18 +1331,6 @@ body {
   }
   .brand-tag {
     display: none;
-  }
-  .provider-pills {
-    order: 3;
-    width: 100%;
-    justify-content: space-between;
-    overflow-x: auto;
-  }
-  .pill {
-    flex: 1;
-    justify-content: center;
-    padding: 6px 8px;
-    font-size: 11px;
   }
   .create-row {
     flex-direction: column;
